@@ -13,6 +13,7 @@ int main(void) {
     printf("Soustraction: %d - %d = %d\n", a, b, soustraction(a, b));
     printf("Multiplication: %d * %d = %d\n", a, b, multiplication(a, b));
     printf("Division: %d / %d = %.2f\n", a, b, division(a, b));
+    printf("Test Git\n");
 
     return 0;
 }
